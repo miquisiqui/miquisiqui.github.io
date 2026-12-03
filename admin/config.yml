@@ -1,0 +1,152 @@
+# Sveltia CMS configuration — the admin panel at /admin
+# Docs: https://sveltiacms.app
+
+backend:
+  name: github
+  repo: miquisiqui/miquisiqui.github.io        # <- change to the GitHub repo, e.g. miquisiqui/miquisiqui.github.io
+  branch: main
+  commit_messages:
+    create: "Nueva obra: {{slug}}"
+    update: "Actualizar obra: {{slug}}"
+    delete: "Eliminar obra: {{slug}}"
+    uploadMedia: "Subir imagen: {{path}}"
+    deleteMedia: "Eliminar imagen: {{path}}"
+
+# Where uploaded photos are stored in the repo, and how they are referenced
+media_folder: images/originals
+public_folder: /images/originals
+
+# Phone photos are shrunk and converted in the browser before upload,
+# so the repo stays light. The site build then makes the final sizes.
+media_libraries:
+  default:
+    config:
+      transformations:
+        raster_image:
+          format: webp
+          quality: 88
+          width: 2600
+          height: 2600
+
+collections:
+  - name: works
+    label: Obras
+    label_singular: Obra
+    description: >
+      Cada obra es una pintura o un dibujo. Sube la foto, llena lo que sepas
+      y guarda. La página se actualiza sola en uno o dos minutos.
+    folder: content/works
+    extension: json
+    format: json
+    create: true
+    delete: true
+    identifier_field: title
+    slug: "{{year}}{{month}}{{day}}-{{hour}}{{minute}}{{second}}"
+    summary: "{{title}} · {{series}} · {{status}}"
+    sortable_fields: [date, title, series, status]
+    view_groups:
+      - label: Serie
+        field: series
+      - label: Estado
+        field: status
+    thumbnail: image
+    fields:
+      - label: Foto de la obra
+        name: image
+        widget: image
+        hint: Una foto derecha y bien iluminada, recortada al borde de la obra.
+
+      - label: Título
+        name: title
+        widget: string
+        required: false
+        hint: Déjalo vacío para mostrar "Untitled Nº …".
+
+      - label: Serie
+        name: series
+        widget: select
+        options: [Paintings, Drawings]
+        default: Paintings
+
+      - label: Técnica
+        name: technique
+        widget: string
+        required: false
+        hint: "Ej: Óleo sobre lienzo · Acrílico sobre papel · Grafito"
+
+      - label: Tamaño
+        name: size
+        widget: string
+        required: false
+        hint: "Ej: 50 × 70 cm"
+
+      - label: Año
+        name: year
+        widget: string
+        required: false
+        hint: "Ej: 2026"
+
+      - label: Estado
+        name: status
+        widget: select
+        required: false
+        options:
+          - { label: "Disponible", value: available }
+          - { label: "Vendida", value: sold }
+          - { label: "No está a la venta", value: not_for_sale }
+        hint: Si está disponible, pon el precio abajo. Vacío muestra "Price —".
+
+      - label: Precio
+        name: price
+        widget: number
+        value_type: int
+        required: false
+        min: 0
+        hint: Solo números, sin puntos. Ej. 1200000
+
+      - label: Moneda
+        name: currency
+        widget: select
+        options: [COP, USD, EUR]
+        default: COP
+
+      - label: Fecha
+        name: date
+        widget: datetime
+        hint: Ordena las obras en la página (la más reciente primero).
+
+      - label: Notas
+        name: notes
+        widget: text
+        required: false
+        hint: Opcional. Un texto corto que aparece en la página de la obra.
+
+      - label: Publicada
+        name: published
+        widget: boolean
+        default: true
+        hint: Apágalo para esconder la obra sin borrarla.
+
+  - name: settings
+    label: Ajustes del sitio
+    files:
+      - name: site
+        label: Perfil y contacto
+        file: content/site.json
+        format: json
+        fields:
+          - { label: Nombre, name: name, widget: string }
+          - { label: Usuario (arriba a la izquierda), name: handle, widget: string }
+          - { label: También conocido como, name: aka, widget: list, field: { label: Nombre, name: alias, widget: string } }
+          - { label: Práctica, name: roles, widget: string }
+          - { label: Ciudad, name: location, widget: string }
+          - { label: Biografía, name: bio, widget: text }
+          - { label: Correo, name: email, widget: string, required: false }
+          - label: Enlaces
+            name: links
+            widget: list
+            required: false
+            summary: "{{label}}"
+            fields:
+              - { label: Nombre, name: label, widget: string, hint: "Ej: Instagram" }
+              - { label: URL, name: url, widget: string }
