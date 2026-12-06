@@ -1508,43 +1508,43 @@ window.PAINTINGS = [
   {
     "id": "p1573",
     "file": "p1573.jpg",
-    "source": "/images/large/p1573.jpg",
-    "width": 1650,
-    "height": 2200,
-    "title": "",
-    "technique": "",
-    "size": "",
-    "year": "",
+    "source": "/images/originals/WhatsApp Image 2026-10-13 at 9.40.53 PM.webp",
+    "width": 921,
+    "height": 1280,
+    "title": "Soñé que te veía pasar",
+    "technique": "oil on canvas",
+    "size": "47,5 * 61 cm",
+    "year": "2026",
     "series": "Paintings",
-    "status": "",
-    "price": null,
-    "currency": "COP",
+    "status": "sold",
+    "price": 624.0,
+    "currency": "USD",
     "notes": "",
     "date": "2026-09-25T00:18:22",
     "palette": [
       {
-        "hex": "#a5a4a0",
-        "w": 0.208
+        "hex": "#af9c8a",
+        "w": 0.202
       },
       {
-        "hex": "#728295",
-        "w": 0.191
+        "hex": "#614843",
+        "w": 0.177
       },
       {
-        "hex": "#434550",
+        "hex": "#817d81",
         "w": 0.176
       },
       {
-        "hex": "#b9b9b2",
-        "w": 0.161
+        "hex": "#c5ac91",
+        "w": 0.169
       },
       {
-        "hex": "#938d87",
-        "w": 0.133
+        "hex": "#9d8a7e",
+        "w": 0.158
       },
       {
-        "hex": "#d3c4a9",
-        "w": 0.13
+        "hex": "#eeb87c",
+        "w": 0.117
       }
     ]
   }
