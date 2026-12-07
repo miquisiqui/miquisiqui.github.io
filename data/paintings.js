@@ -44,6 +44,49 @@ window.PAINTINGS = [
     ]
   },
   {
+    "id": "20260807-173300",
+    "file": "20260807-173300.jpg",
+    "source": "/images/originals/WhatsApp Image 2026-10-15 at 12.55.09 PM.webp",
+    "width": 909,
+    "height": 1280,
+    "title": "No tengo un peso",
+    "technique": "oil on canvas",
+    "size": "47,5 x 61 cm",
+    "year": "2026",
+    "series": "Paintings",
+    "status": "available",
+    "price": 624.0,
+    "currency": "USD",
+    "notes": "",
+    "date": "2026-08-07T12:33:00",
+    "palette": [
+      {
+        "hex": "#7c5021",
+        "w": 0.235
+      },
+      {
+        "hex": "#adc6d7",
+        "w": 0.186
+      },
+      {
+        "hex": "#c4c7cd",
+        "w": 0.173
+      },
+      {
+        "hex": "#c9d0d5",
+        "w": 0.165
+      },
+      {
+        "hex": "#8f692b",
+        "w": 0.159
+      },
+      {
+        "hex": "#9a8567",
+        "w": 0.081
+      }
+    ]
+  },
+  {
     "id": "p1950",
     "file": "p1950.jpg",
     "source": "/images/originals/WhatsApp Image 2026-10-13 at 9.52.44 PM.webp",
