@@ -8,7 +8,16 @@ window.SITE = {
   ],
   "roles": "Artist & musician",
   "location": "Bogotá, Colombia",
-  "bio": "Miguel Moya, best known as “Miquisiqui” or “perro con chaqueta” is a Colombian artist and musician based in Bogotá. His project is in a constant search to get him out of the lethargy of his life and give meaning to the ephemeral.",
-  "email": "",
-  "links": []
+  "bio": "Miguel Moya es un artista colombiano. Su obra pictórica tiene un carácter autobiográfico y en ella se exploran ideas como la melancolía y la soledad, además de retratar espacios liminales y el mundo onírico del artista.\nMiguel Moya is a Colombian artist. His pictorial work has an autobiographical nature, exploring ideas such as melancholy and solitude, while also portraying liminal spaces and the artist’s dreamlike world.\nMiguel Moya est un artiste colombien. Son œuvre picturale revêt un caractère autobiographique et explore des notions telles que la mélancolie et la solitude, tout en représentant des espaces liminaux et l’univers onirique de l’artiste.",
+  "email": "miquisiqui@gmail.com",
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/perroconchaqueta/"
+    },
+    {
+      "label": "Youtube",
+      "url": "https://www.youtube.com/@Miquisiqui"
+    }
+  ]
 };
