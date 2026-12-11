@@ -345,6 +345,49 @@ window.PAINTINGS = [
     ]
   },
   {
+    "id": "20251111-225500",
+    "file": "20251111-225500.jpg",
+    "source": "/images/originals/IMG_1837.webp",
+    "width": 1950,
+    "height": 2600,
+    "title": "Miguelito y yo",
+    "technique": "color pencils on paper",
+    "size": "21 x 29 cm",
+    "year": "2025",
+    "series": "Drawings",
+    "status": "available",
+    "price": 147.0,
+    "currency": "USD",
+    "notes": "",
+    "date": "2025-11-11T17:55:00",
+    "palette": [
+      {
+        "hex": "#fac8a6",
+        "w": 0.198
+      },
+      {
+        "hex": "#edbc9c",
+        "w": 0.187
+      },
+      {
+        "hex": "#d9b59c",
+        "w": 0.184
+      },
+      {
+        "hex": "#c59386",
+        "w": 0.168
+      },
+      {
+        "hex": "#fdcda8",
+        "w": 0.151
+      },
+      {
+        "hex": "#e9c5a3",
+        "w": 0.113
+      }
+    ]
+  },
+  {
     "id": "20250828-224700",
     "file": "20250828-224700.jpg",
     "source": "/images/originals/IMG_2093.webp",
