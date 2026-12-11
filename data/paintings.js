@@ -345,6 +345,49 @@ window.PAINTINGS = [
     ]
   },
   {
+    "id": "20250828-224700",
+    "file": "20250828-224700.jpg",
+    "source": "/images/originals/IMG_2093.webp",
+    "width": 1950,
+    "height": 2600,
+    "title": "La vida es un regalo",
+    "technique": "color pencils on paper",
+    "size": "21 x 29 cm",
+    "year": "2025",
+    "series": "Drawings",
+    "status": "sold",
+    "price": 147.0,
+    "currency": "USD",
+    "notes": "",
+    "date": "2025-08-28T17:47:00",
+    "palette": [
+      {
+        "hex": "#d8cfc9",
+        "w": 0.312
+      },
+      {
+        "hex": "#eaded3",
+        "w": 0.18
+      },
+      {
+        "hex": "#dedcd2",
+        "w": 0.13
+      },
+      {
+        "hex": "#b49d96",
+        "w": 0.129
+      },
+      {
+        "hex": "#f2e0d3",
+        "w": 0.125
+      },
+      {
+        "hex": "#f5e5d3",
+        "w": 0.124
+      }
+    ]
+  },
+  {
     "id": "p1950",
     "file": "p1950.jpg",
     "source": "/images/originals/WhatsApp Image 2026-10-13 at 9.52.44 PM.webp",
