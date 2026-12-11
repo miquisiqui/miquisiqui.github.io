@@ -388,6 +388,49 @@ window.PAINTINGS = [
     ]
   },
   {
+    "id": "20250821-225200",
+    "file": "20250821-225200.jpg",
+    "source": "/images/originals/IMG_2088.webp",
+    "width": 1950,
+    "height": 2600,
+    "title": "Perro tristecito",
+    "technique": "sanguine on paper",
+    "size": "21 x 29 cm",
+    "year": "2025",
+    "series": "Drawings",
+    "status": "available",
+    "price": 147.0,
+    "currency": "USD",
+    "notes": "",
+    "date": "2025-08-21T17:52:00",
+    "palette": [
+      {
+        "hex": "#dddbd5",
+        "w": 0.238
+      },
+      {
+        "hex": "#ede2d5",
+        "w": 0.187
+      },
+      {
+        "hex": "#e3dbd5",
+        "w": 0.172
+      },
+      {
+        "hex": "#e6e1d7",
+        "w": 0.164
+      },
+      {
+        "hex": "#e4ded5",
+        "w": 0.155
+      },
+      {
+        "hex": "#dbc2b6",
+        "w": 0.083
+      }
+    ]
+  },
+  {
     "id": "20250708-224900",
     "file": "20250708-224900.jpg",
     "source": "/images/originals/IMG_2086.webp",
