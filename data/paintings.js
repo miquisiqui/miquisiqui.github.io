@@ -388,6 +388,49 @@ window.PAINTINGS = [
     ]
   },
   {
+    "id": "20250708-224900",
+    "file": "20250708-224900.jpg",
+    "source": "/images/originals/IMG_2086.webp",
+    "width": 2600,
+    "height": 1950,
+    "title": "Saudade",
+    "technique": "color pencils on paper",
+    "size": "21 x 29 cm",
+    "year": "2025",
+    "series": "Drawings",
+    "status": "available",
+    "price": 150.0,
+    "currency": "USD",
+    "notes": "",
+    "date": "2025-07-08T17:49:00",
+    "palette": [
+      {
+        "hex": "#e4dbd3",
+        "w": 0.214
+      },
+      {
+        "hex": "#ded3c9",
+        "w": 0.193
+      },
+      {
+        "hex": "#a5acae",
+        "w": 0.165
+      },
+      {
+        "hex": "#efdac9",
+        "w": 0.161
+      },
+      {
+        "hex": "#d5dcd9",
+        "w": 0.148
+      },
+      {
+        "hex": "#f0ded0",
+        "w": 0.119
+      }
+    ]
+  },
+  {
     "id": "p1950",
     "file": "p1950.jpg",
     "source": "/images/originals/WhatsApp Image 2026-10-13 at 9.52.44 PM.webp",
