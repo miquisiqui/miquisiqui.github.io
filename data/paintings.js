@@ -474,6 +474,49 @@ window.PAINTINGS = [
     ]
   },
   {
+    "id": "20250611-225400",
+    "file": "20250611-225400.jpg",
+    "source": "/images/originals/IMG_1838.webp",
+    "width": 1950,
+    "height": 2600,
+    "title": "El sueño a la sombra",
+    "technique": "color pencils on paper",
+    "size": "21 x 29 cm",
+    "year": "2025",
+    "series": "Drawings",
+    "status": "available",
+    "price": 147.0,
+    "currency": "USD",
+    "notes": "",
+    "date": "2025-06-11T17:54:00",
+    "palette": [
+      {
+        "hex": "#f7d3b9",
+        "w": 0.218
+      },
+      {
+        "hex": "#7d5e53",
+        "w": 0.187
+      },
+      {
+        "hex": "#fad7bc",
+        "w": 0.178
+      },
+      {
+        "hex": "#fddac0",
+        "w": 0.169
+      },
+      {
+        "hex": "#d4a892",
+        "w": 0.14
+      },
+      {
+        "hex": "#f1cbb0",
+        "w": 0.108
+      }
+    ]
+  },
+  {
     "id": "p1950",
     "file": "p1950.jpg",
     "source": "/images/originals/WhatsApp Image 2026-10-13 at 9.52.44 PM.webp",
